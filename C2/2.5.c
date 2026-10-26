@@ -1,5 +1,15 @@
 #include <stdio.h>
-
+int LeapYear(int year)
+{
+    if ((year % 4 == 0 && year % 100 != 0) || (year % 400 == 0))
+    {
+        return 1; // Leap year
+    }
+    else
+    {
+        return 0; // Not a leap year
+    }
+}
 int main(){
     int y,m;
     printf("Enter a year: ");
@@ -37,16 +47,5 @@ int main(){
     default:
         printf("Invalid month.\n");
         break;
-    }
-}
-int LeapYear(int year)
-{
-    if ((year % 4 == 0 && year % 100 != 0) || (year % 400 == 0))
-    {
-        return 1; // Leap year
-    }
-    else
-    {
-        return 0; // Not a leap year
     }
 }
