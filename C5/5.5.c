@@ -13,4 +13,5 @@ int main() {
     printf("input a number: ");
     scanf("%d", &n);
     print(n);
+    return 0;
 }
