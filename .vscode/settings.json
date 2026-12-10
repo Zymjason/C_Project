@@ -1,5 +1,4 @@
 {
-  "C_Cpp.default.compilerPath": "d:\\mingw64\\bin\\gcc.exe",
   "C_Cpp_Runner.cCompilerPath": "gcc",
   "C_Cpp_Runner.cppCompilerPath": "g++",
   "C_Cpp_Runner.debuggerPath": "gdb",

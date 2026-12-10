@@ -8,8 +8,8 @@
       "args": [],
       "stopAtEntry": false,
       "externalConsole": true,
-      "cwd": "c:/Users/Zym13/Desktop/project",
-      "program": "c:/Users/Zym13/Desktop/project/build/Debug/outDebug",
+      "cwd": "c:/Users/Zym13/Desktop/Project/C6",
+      "program": "c:/Users/Zym13/Desktop/Project/C6/build/Debug/outDebug",
       "MIMode": "gdb",
       "miDebuggerPath": "gdb",
       "setupCommands": [
